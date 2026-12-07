@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GetMax Revenue Agents: AI agents that work denied insurance claims</title>
+<meta name="description" content="GetMax revenue agents find denied claims, sort them by cause, fix and resubmit, and leave a proof trail. Built for US medical practices.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="wordmark" href="#top" aria-label="GetMax home">GetMax</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <span>Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#product">Product</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm" href="#contact">Book a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 2. Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Revenue agents for US medical practices</p>
+        <h1 id="hero-title">Denied claims, worked for you.</h1>
+        <p class="hero-sub">GetMax revenue agents find denied claims, sort them by cause, fix and resubmit, and leave a proof trail you can read.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Book a demo</a>
+          <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
+        </div>
+        <p class="hero-note">HIPAA and SOC 2 aligned. Demos use sample data only.</p>
+      </div>
+      <div class="hero-visual" id="hero-visual">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <p class="hero-visual-caption">A claim (cube) flowing into the agent (sphere).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Logo strip placeholder -->
+  <section class="section logos" aria-labelledby="logos-title">
+    <div class="container">
+      <h2 id="logos-title">Works with your EHR and clearinghouse</h2>
+      <p class="section-sub">We connect to the systems you already use. Real names go here after setup.</p>
+      <ul class="pill-row" aria-label="Integration placeholders">
+        <li class="pill">[EHR]</li>
+        <li class="pill">[Clearinghouse]</li>
+        <li class="pill">[Payer portal]</li>
+        <li class="pill">[RCM partner]</li>
+        <li class="pill">[Billing software]</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. Bento grid of 6 feature cards -->
+  <section id="product" class="section features" aria-labelledby="features-title">
+    <div class="container">
+      <h2 id="features-title">What the agents do</h2>
+      <p class="section-sub">Six jobs on every denied claim, from finding it to proving the fix.</p>
+      <div class="bento">
+        <article class="card" data-reveal>
+          <span class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 3h7l4 4v9a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/>
+              <path d="M14 3v4h4"/>
+              <circle cx="11" cy="12.5" r="2.6"/>
+              <path d="M13 14.5l2.2 2.2"/>
+            </svg>
+          </span>
+          <h3>Find denials</h3>
+          <p>Pulls denied and rejected claims from your clearinghouse every day.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5h16l-6 7v6l-4 2v-8L4 5z"/>
+            </svg>
+          </span>
+          <h3>Sort by cause</h3>
+          <p>Groups claims by denial code and the real reason behind it.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19h5v-4h5v-4h5V7"/>
+              <path d="M16.5 4.5L19 7l-2.5 2.5"/>
+            </svg>
+          </span>
+          <h3>Fix ladder</h3>
+          <p>Works the steps in order: call the payer, file a corrected claim, appeal last.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3h9l3 3v15H6V3z"/>
+              <path d="M9 12.5l2 2 4-4.5"/>
+            </svg>
+          </span>
+          <h3>Proof trail</h3>
+          <p>Every call, fix, and resubmission saved to a trail your team can read.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="8"/>
+              <path d="M12 8v4l3 2"/>
+              <path d="M4 12a8 8 0 0 1 8-8" stroke-dasharray="2 3"/>
+            </svg>
+          </span>
+          <h3>Payer history check</h3>
+          <p>Checks how this payer handled the same denial before the agents act.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="5" width="16" height="15" rx="2"/>
+              <path d="M4 9h16M8 3v4M16 3v4"/>
+              <path d="M8 13h3M8 16h6"/>
+            </svg>
+          </span>
+          <h3>Weekly report</h3>
+          <p>One plain report each week: what was worked, fixed, and still open.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. How it works -->
+  <section id="how-it-works" class="section how" aria-labelledby="how-title">
+    <div class="container">
+      <h2 id="how-title">How it works</h2>
+      <p class="section-sub">Three steps to set up. The agents do the daily work after that.</p>
+      <ol class="steps">
+        <li data-reveal>
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>Connect</h3>
+          <p>We connect to your clearinghouse and EHR exports, starting with read-only access.</p>
+        </li>
+        <li data-reveal>
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>Agents work the queue</h3>
+          <p>Claims are sorted by cause, worked through the fix ladder, and resubmitted.</p>
+        </li>
+        <li data-reveal>
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>You see every step</h3>
+          <p>A proof trail per claim, plus one weekly report for the whole batch.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6. Terminal-style example log -->
+  <section class="section terminal-section" aria-labelledby="terminal-title">
+    <div class="container container-narrow">
+      <h2 id="terminal-title">Watch the work, line by line</h2>
+      <p class="section-sub">A made-up log of one claim being worked, start to finish.</p>
+      <div class="terminal" data-reveal>
+        <div class="terminal-head">
+          <span class="t-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="t-label">Example, made up data</span>
+        </div>
+        <div class="terminal-body">
+          <p class="t-line"><span class="t-cmd">$</span> getmax run --batch sim-2026-12-07</p>
+          <p class="t-line"><span class="t-time">09:00:12</span> pulled 412 denied claims from the clearinghouse feed</p>
+          <p class="t-line"><span class="t-time">09:00:15</span> sorted by cause: <span class="t-brand">168 CO-97 (bundled)</span>, <span class="t-brand">96 CO-16 (missing info)</span>, 148 other</p>
+          <p class="t-line"><span class="t-time">09:00:44</span> claim SIM-004482 · CO-97 · bundled into a facility fee</p>
+          <p class="t-line"><span class="t-time">09:00:51</span> payer history: same bundle denied 14 times this year</p>
+          <p class="t-line"><span class="t-time">09:01:02</span> ladder step 1 of 3: call payer, no answer, note logged</p>
+          <p class="t-line"><span class="t-time">09:01:20</span> ladder step 2 of 3: <span class="t-ok">corrected claim submitted</span> with a note</p>
+          <p class="t-line"><span class="t-time">09:01:33</span> ladder step 3 of 3: appeal drafted, held until the corrected claim resolves</p>
+          <p class="t-line"><span class="t-time">09:01:47</span> proof trail saved: 7 events, 3 documents</p>
+          <p class="t-line"><span class="t-ok">SIM-004482 resubmitted, awaiting payer response</span></p>
+          <p class="t-line"><span class="t-time">09:02:00</span> batch done: 380 worked, 24 held for humans, weekly report queued</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Stats row (sample numbers) -->
+  <section class="section stats" aria-labelledby="stats-title">
+    <div class="container">
+      <h2 id="stats-title">By the numbers</h2>
+      <p class="section-sub">Every figure below is a sample placeholder, not a result from a real clinic.</p>
+      <ul class="stats-grid">
+        <li data-reveal>
+          <p class="stat-num">380 <span class="chip">sample</span></p>
+          <p class="stat-label">claims worked per week</p>
+        </li>
+        <li data-reveal>
+          <p class="stat-num">9 <span class="chip">sample</span></p>
+          <p class="stat-label">denial causes sorted</p>
+        </li>
+        <li data-reveal>
+          <p class="stat-num">1 <span class="chip">sample</span></p>
+          <p class="stat-label">weekly report, every week</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. Security -->
+  <section id="security" class="section security" aria-labelledby="security-title">
+    <div class="container security-grid">
+      <div class="security-copy">
+        <h2 id="security-title">Built for patient data</h2>
+        <p>GetMax adheres to HIPAA and SOC 2. Agents run with least-privilege access, read-only where they can, and every action lands in an audit log your compliance team can read. Demos and code samples use sample data, never real patient records.</p>
+        <ul class="badge-row" aria-label="Compliance badges">
+          <li class="badge">HIPAA</li>
+          <li class="badge">SOC 2</li>
+        </ul>
+      </div>
+      <div class="security-side" data-reveal>
+        <p class="security-side-title">What your team gets</p>
+        <ul class="check-list">
+          <li>Read-only access by default</li>
+          <li>An audit log of every agent action</li>
+          <li>Hold-for-human rules on anything risky</li>
+          <li>Sample data in all demos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Final CTA band -->
+  <section class="section cta-section" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta" data-reveal>
+        <h2 id="cta-title">Put your denial queue to work</h2>
+        <p>Book a short walkthrough. We run it on a sample denial mix, never on patient data.</p>
+        <a class="btn btn-light" href="#contact">Book a demo</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p class="wordmark">GetMax</p>
+      <p class="footer-tag">AI revenue agents for denied insurance claims. For US medical practices.</p>
+    </div>
+    <div class="footer-contact">
+      <h2>Contact</h2>
+      <p>Email: [email]</p>
+      <p>Phone: [phone]</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <ul>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 GetMax Healthcare Solutions. This is a demo site; all numbers on it are sample data.</p>
+  </div>
+</footer>
+
+</body>
+</html>
